@@ -2,6 +2,8 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/srinipusuluri/ai-python-03-calculator/blob/main/notebook.ipynb)
 
+<img width="323" height="373" alt="image" src="https://github.com/user-attachments/assets/92038621-d8cf-4b41-8b78-4bb6fe140dbb" />
+
 Build a four-operation calculator that reads two numbers and an operator.
 
 Part of the **AI Python Projects - Basics** series (3 of 25).
